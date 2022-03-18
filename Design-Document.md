@@ -15,3 +15,4 @@ We recommend against the use of polling due to HTTP traffic and server load conc
 
 We used Firebase as Database :
 Firebase is categorized as a NoSQL database program, which stores data in JSON-like documents.
+Ngrok is a cross-platform application that exposes local server ports to the Internet
